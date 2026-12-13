@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Tracker</title>
+    <!-- tailwind CSS & DaisyUI -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+
+    <style>
+        * {
+            font-family: "Geist", sans-serif;
+            background-color: #F8FAFC;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen py-10 px-4 sm:px-8 text-slate-800">
+    <div class="max-w-[1110px] mx-auto">
+        <!-- header title -->
+        <h1 class="text-[32px] font-bold text-[#002C5C] mb-6">Job Application Tracker</h1>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pb-[30px] mb-[30px] border-b-2 border-[#E6E7E9]">
+            <div class=" bg-white rounded-[8px] p-[20px] border border-[#F1F2F4] shadow-sm">
+                <p class="text-[14px] font-semibold text-[#323B49] bg-white">Total</p>
+                <p id="total-count" class="text-[24px] font-bold text-[#002C5C] bg-white">8</p>
+            </div>
+            <div class=" bg-white rounded-[8px] p-[20px] border border-[#F1F2F4] shadow-sm">
+                <p class="text-[14px] font-semibold text-[#323B49] bg-white">Interview</p>
+                <p id="interview-count" class="text-[24px] font-bold text-[#10B981] bg-white">0</p>
+            </div>
+            <div class=" bg-white rounded-[8px] p-[20px] border border-[#F1F2F4] shadow-sm">
+                <p class="text-[14px] font-semibold text-[#323B49] bg-white">Rejected</p>
+                <p id="rejected-count" class="text-[24px] font-bold text-[#EF4444] bg-white">0</p>
+            </div>
+        </div>
+
+        <!-- card section header -->
+        <div class="flex justify-between items-center mb-[24px]">
+            <h1 class="font-semibold text-[20px] text-[#111827]">Available Jobs</h1>
+            <span id="available-job-count" class="font-normal text-[16px] text-[#64748B]">8 job</span>
+        </div>
+        <div class="gap-[8px] flex">
+            <button id="tab-all" class="btn btn-sm bg-white hover:bg-black-100 hover:text-white text-[#64748B] border-[1px] border-[#F1F2F4] rounded-[4px] px-7 font-semibold text-[12px]">
+                All
+            </button>
+            <button id="tab-interview" class="btn btn-sm bg-white hover:bg-black-100 hover:text-white text-[#64748B] border-[1px] border-[#F1F2F4] rounded-[4px] px-7 font-semibold text-[12px]">
+                Interview
+            </button>
+            <button id="tab-rejected" class="btn btn-sm bg-white hover:bg-black-100 hover:text-white text-[#64748B] border-[1px] border-[#F1F2F4] rounded-[4px] px-7 font-semibold text-[12px]">
+                Rejected
+            </button>
+        </div>
+
+        <!-- Job Cards Section -->
+        <div id="job-list" class="mt-4 space-y-4">
+            <!-- JavaScript দিয়ে এখানে Job Card তৈরি হবে -->
+        </div>
+
+        <!-- Empty Message -->
+        <div id="empty-message"
+            class="hidden bg-white p-10 rounded-xl border border-slate-200 text-center text-slate-400">
+            No jobs found.
+        </div>
+        <!-- hidden card -->
+        <div id="card-delete"
+            class=" hidden bg-white p-10 rounded-xl border border-slate-200 text-center text-slate-400">
+            No jobs found.
+        </div>
+    </div>
+
+    <script src="script/dom.js"></script>
+</body>
+
+</html>
